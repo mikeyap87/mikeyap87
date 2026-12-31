@@ -6,10 +6,16 @@ I build practical AI-enabled tools that connect business workflows, product desi
 
 [Portfolio and selected work](https://michael-yap.univenturestudio.com/) · [Spiral Combat](https://spiralcombat.com/) · [CityAtlas](https://city.univenturestudio.com/)
 
+## Real outcomes from my own businesses
+
+- [Member platform recovery](https://michael-yap.univenturestudio.com/case-studies/spiral-combat-member-platform-recovery.html) · July 2026 — 19 missing records restored, two private records preserved, 332 automated checks passed, and access verified through two paying-member sessions. I defined the safe recovery scope and used AI to help implement and verify it.
+- [Publishing workflow reliability](https://michael-yap.univenturestudio.com/case-studies/ai-workflow-publishing-system.html) · October 2026 — a missing scheduled post exposed the gap between 28 practice checks and live delivery; the connection was restored, duplicate risk checked, and one actual post verified. A dated recovery case, not proof of today's unattended publishing.
+
 ## Selected public projects
 
 | Project | What it does | Status |
 | --- | --- | --- |
+| [Receipt Gate](https://github.com/mikeyap87/receipt-gate) | Runnable reliability lab for approval, duplicate-safe recovery and outcome verification; 10 automated checks passed | Synthetic-data demonstration |
 | [Meeting Intelligence](https://github.com/mikeyap87/meeting-intelligence) | Local-first meeting recording, searchable transcripts, optional AI summaries and follow-up assistance | macOS / local-web MVP |
 | [Brand Kit Studio](https://github.com/mikeyap87/brand-kit-studio) | Converts product context into implementation-ready brand assets, design tokens and repository guidance, with approval and backup before installation | Local-first MVP |
 | [ClipShelf](https://github.com/mikeyap87/clipshelf) | Swift macOS clipboard history and reusable text expansion, designed to keep content on-device | macOS MVP |
