@@ -13,7 +13,7 @@ I build practical AI-enabled tools that connect business workflows, product desi
 | [Meeting Intelligence](https://github.com/mikeyap87/meeting-intelligence) | Local-first meeting recording, searchable transcripts, optional AI summaries and follow-up assistance | macOS / local-web MVP |
 | [Brand Kit Studio](https://github.com/mikeyap87/brand-kit-studio) | Converts product context into implementation-ready brand assets, design tokens and repository guidance, with approval and backup before installation | Local-first MVP |
 | [ClipShelf](https://github.com/mikeyap87/clipshelf) | Swift macOS clipboard history and reusable text expansion, designed to keep content on-device | macOS MVP |
-| [CityAtlas](https://github.com/mikeyap87/cityatlas) | Local discovery, source-backed travel guides and business inquiry flows | [Public Vancouver experience](https://city.univenturestudio.com/) |
+| CityAtlas | Local discovery, source-backed travel guides and business inquiry flows | [Public Vancouver experience](https://city.univenturestudio.com/) |
 
 ## A business-first approach to AI
 
